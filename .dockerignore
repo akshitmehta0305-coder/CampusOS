@@ -1,0 +1,11 @@
+.venv
+.venv_local
+backend/.venv
+backend/data
+backend/tests/.tmp
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.git
+Swiggy_CampusOS_Walkthrough.mp4
+docs/screenshots
